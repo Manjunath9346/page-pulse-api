@@ -3,8 +3,8 @@
 Built for the Digital Heroes SDE Task.
 
 ## Live URL
-[**[https://your-app.onrender.com](https://your-app.onrender.com)**](https://page-pulse-api-rcjz.onrender.com
-)
+https://page-pulse-api-rcjz.onrender.com
+
 ### API Documentation
 
 https://page-pulse-api-rcjz.onrender.com/docs
