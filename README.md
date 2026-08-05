@@ -22,13 +22,10 @@ Built for the Digital Heroes SDE Task.
   "url": "https://google.com"
 }
 
-## Screenshots
+## Live Demo
 
-### Homepage
-![Homepage](screenshots/homepage.png)
+https://page-pulse-api-rcjz.onrender.com
 
-### Results
-![Results](screenshots/results.png)
+### API Documentation
 
-### API Docs
-![API Docs](screenshots/docs.png)
+https://page-pulse-api-rcjz.onrender.com/docs
